@@ -1,0 +1,16 @@
+docker-compose.yml
+
+
+# This is better - ignores unnecessary files but keeps what Docker needs
+.git/
+.gitignore
+*.log
+logs/
+node_modules/
+.vscode/
+.idea/
+*.swp
+*.swo
+dist/
+build/
+README.md
